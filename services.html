@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Découvrez le catalogue de produits et services d'IBO KINKAY S.A. : ciment, outillage DeWALT, batteries, échelles, plomberie et livraison en Haïti."
+    />
+    <title>
+      Produits & Services | IBO KINKAY S.A. - Matériaux & Quincaillerie
+    </title>
+    <link rel="icon" type="image/png" href="images/logo/favicon.png" />
+
+    <!-- Feuille de style Bootstrap 5 (CSS uniquement) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+
+    <!-- Feuille de style personnalisée -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- EN-TÊTE ET NAVIGATION COMMUNE -->
+    <header class="site-header">
+      <div class="container py-2">
+        <div
+          class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3"
+        >
+          <a
+            href="index.html"
+            class="d-flex align-items-center"
+            aria-label="Accueil IBO KINKAY"
+          >
+            <img
+              src="images/logo/logo-cropped.png"
+              alt="Logo officiel IBO KINKAY S.A."
+              class="brand-logo-img"
+            />
+          </a>
+
+          <nav class="site-nav" aria-label="Navigation principale">
+            <a href="index.html" class="site-nav-link">Accueil</a>
+            <a href="apropos.html" class="site-nav-link">À propos</a>
+            <a href="services.html" class="site-nav-link active"
+              >Services & Produits</a
+            >
+            <a href="realisations.html" class="site-nav-link">Réalisations</a>
+            <a href="contact.html" class="site-nav-link nav-cta"
+              >Contactez-nous</a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- BANNIÈRE DE LA PAGE -->
+    <div class="page-header">
+      <div class="container">
+        <h1>Produits & Services</h1>
+        <p>
+          Un stock réel permanent en magasin et des solutions logistiques
+          adaptées
+        </p>
+      </div>
+    </div>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main class="container mb-5">
+      <div class="alert alert-info" role="note">
+        <strong>Information aux visiteurs :</strong> Ce site est un site vitrine
+        informatif sans système de commerce électronique (pas de panier virtuel
+        ni de paiement en ligne). Pour vérifier les disponibilités en temps réel
+        et obtenir un devis proforma officiel, contactez directement nos
+        comptoirs de Delmas ou de Pétion-Ville.
+      </div>
+
+      <!-- INTRODUCTION -->
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Nos 6 grandes familles de produits</h2>
+        <p class="text-muted">
+          Des matériaux certifiés et de l'outillage de première qualité pour
+          tous corps d'état
+        </p>
+      </div>
+
+      <!-- BARRE DE RECHERCHE (FILTRE JAVASCRIPT) -->
+      <div class="row justify-content-center mb-4">
+        <div class="col-12 col-md-8 col-lg-6">
+          <label for="recherche-produits" class="form-label fw-semibold">
+            Rechercher une catégorie ou un produit
+          </label>
+          <input
+            type="search"
+            id="recherche-produits"
+            class="form-control"
+            placeholder="Ex : DeWALT, ciment, PVC, batterie, peinture..."
+          />
+        </div>
+      </div>
+
+      <p
+        id="aucun-resultat"
+        class="alert alert-warning text-center d-none"
+        role="status"
+      >
+        Aucune catégorie ne correspond à votre recherche.
+      </p>
+
+      <!-- GRILLE DES 6 FAMILLES DE PRODUITS -->
+      <div class="row g-4 mb-5">
+        <!-- 1. Quincaillerie & Outillage DeWALT / Stanley (PHOTO RÉELLE DU RAYON) -->
+        <div class="col-12 col-md-6 col-lg-4 carte-produit">
+          <article class="ibo-card">
+            <img
+              src="images/produits/rayon-outillage-dewalt.png"
+              alt="Rayon outillage officiel DeWALT en magasin chez IBO Kinkay"
+              class="ibo-card-img"
+            />
+            <div class="ibo-card-body">
+              <span class="badge bg-danger mb-2 align-self-start"
+                >Rayon Magasin Réel</span
+              >
+              <h3 class="ibo-card-title">1. Quincaillerie & Outillage Pro</h3>
+              <p class="ibo-card-text">
+                Gamme complète d'outils électroportatifs et manuels pour
+                artisans et entreprises du bâtiment :
+              </p>
+              <ul class="text-muted small ps-3 mb-3">
+                <li>
+                  Perceuses, meuleuses, scies circulaires et perforateurs DeWALT
+                </li>
+                <li>
+                  Outils à main Stanley et Truper (marteaux, niveaux, truelles)
+                </li>
+                <li>
+                  Disques de coupe, lames diamantées, forêts et mèches béton
+                </li>
+                <li>
+                  Visserie zinguée, boulons haute résistance, chevilles
+                  d'ancrage
+                </li>
+              </ul>
+              <div class="mt-auto">
+                <span class="badge bg-primary"
+                  >Garantie fabricant certifiée</span
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2. Équipements de chantier, Énergie & Sécurité (PHOTO RÉELLE DU STOCK) -->
+        <div class="col-12 col-md-6 col-lg-4 carte-produit">
+          <article class="ibo-card">
+            <img
+              src="images/produits/rayon-equipements-batteries.png"
+              alt="Stock d'échelles industrielles, batteries onduleurs et brouettes"
+              class="ibo-card-img"
+            />
+            <div class="ibo-card-body">
+              <span class="badge bg-danger mb-2 align-self-start"
+                >Stock Entrepôt Réel</span
+              >
+              <h3 class="ibo-card-title">2. Équipements, Énergie & Chantier</h3>
+              <p class="ibo-card-text">
+                Solutions pour l'autonomie énergétique et les travaux en hauteur
+                :
+              </p>
+              <ul class="text-muted small ps-3 mb-3">
+                <li>
+                  Batteries à décharge profonde pour onduleurs (inverters) et
+                  systèmes solaires
+                </li>
+                <li>
+                  Échelles télescopiques et escabeaux professionnels en
+                  aluminium renforcé
+                </li>
+                <li>
+                  Brouettes de chantier métalliques renforcées, pelles et
+                  pioches
+                </li>
+                <li>
+                  Équipements de protection individuelle (casques, gants,
+                  lunettes)
+                </li>
+              </ul>
+              <div class="mt-auto">
+                <span class="badge bg-primary">Haute résistance chantier</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3. Matériaux de gros œuvre -->
+        <div class="col-12 col-md-6 col-lg-4 carte-produit">
+          <article class="ibo-card">
+            <img
+              src="images/produits/materiaux.jpg"
+              alt="Sacs de ciment et armatures pour le gros œuvre"
+              class="ibo-card-img"
+            />
+            <div class="ibo-card-body">
+              <span class="badge bg-secondary mb-2 align-self-start"
+                >Fondations & Dalles</span
+              >
+              <h3 class="ibo-card-title">3. Matériaux & Gros Œuvre</h3>
+              <p class="ibo-card-text">
+                L'ossature fondamentale de votre bâtiment requiert des
+                composants de haute résistance :
+              </p>
+              <ul class="text-muted small ps-3 mb-3">
+                <li>Ciment IBO et ciments hydrauliques normalisés en sacs</li>
+                <li>Fer tor à béton (armatures de différentes sections)</li>
+                <li>
+                  Blocs de ciment pleins et creux, sable de carrière calibré
+                </li>
+                <li>Fils de ligature, treillis et agrégats de concassage</li>
+              </ul>
+              <div class="mt-auto">
+                <span class="badge bg-primary"
+                  >Stock Delmas en vrac et sacs</span
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4. Plomberie & Sanitaires -->
+        <div class="col-12 col-md-6 col-lg-4 carte-produit">
+          <article class="ibo-card">
+            <img
+              src="images/produits/plomberie.jpg"
+              alt="Tubes et vannes de plomberie"
+              class="ibo-card-img"
+            />
+            <div class="ibo-card-body">
+              <span class="badge bg-secondary mb-2 align-self-start"
+                >Fluides & Réseaux</span
+              >
+              <h3 class="ibo-card-title">4. Plomberie & Sanitaires</h3>
+              <p class="ibo-card-text">
+                Des circuits d'alimentation et d'évacuation fiables et sans
+                fuite :
+              </p>
+              <ul class="text-muted small ps-3 mb-3">
+                <li>
+                  Tuyauterie PVC pression et PVC évacuation (tous diamètres)
+                </li>
+                <li>Coudes, tés, manchons, colles PVC haute prise et téflon</li>
+                <li>
+                  Vannes d'arrêt robustes en laiton et clapets anti-retour
+                </li>
+                <li>
+                  Raccords pour citernes, réservoirs d'eau et surpresseurs
+                </li>
+              </ul>
+              <div class="mt-auto">
+                <span class="badge bg-primary"
+                  >Résistance aux fortes pressions</span
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 5. Électricité & Éclairage -->
+        <div class="col-12 col-md-6 col-lg-4 carte-produit">
+          <article class="ibo-card">
+            <img
+              src="images/produits/electricite.jpg"
+              alt="Câbles électriques et tableaux de disjoncteurs"
+              class="ibo-card-img"
+            />
+            <div class="ibo-card-body">
+              <span class="badge bg-secondary mb-2 align-self-start"
+                >Installations Électriques</span
+              >
+              <h3 class="ibo-card-title">5. Électricité & Câblage</h3>
+              <p class="ibo-card-text">
+                Conformité et sécurité incendie pour les installations
+                résidentielles :
+              </p>
+              <ul class="text-muted small ps-3 mb-3">
+                <li>Câbles en cuivre isolés (calibres THHN/THWN normalisés)</li>
+                <li>Disjoncteurs thermo-magnétiques et coffrets modulaires</li>
+                <li>
+                  Interrupteurs, prises murales blindées et boîtes de dérivation
+                </li>
+                <li>
+                  Éclairages LED économiques et projecteurs extérieurs étanches
+                </li>
+              </ul>
+              <div class="mt-auto">
+                <span class="badge bg-primary"
+                  >Normes de sécurité électrique</span
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 6. Peintures & Finitions -->
+        <div class="col-12 col-md-6 col-lg-4 carte-produit">
+          <article class="ibo-card">
+            <img
+              src="images/produits/peinture.jpg"
+              alt="Pots de peinture et rouleaux applicateurs"
+              class="ibo-card-img"
+            />
+            <div class="ibo-card-body">
+              <span class="badge bg-secondary mb-2 align-self-start"
+                >Second Œuvre & Décor</span
+              >
+              <h3 class="ibo-card-title">6. Peintures & Finitions</h3>
+              <p class="ibo-card-text">
+                Protection et embellissement pour façades intérieures et
+                extérieures :
+              </p>
+              <ul class="text-muted small ps-3 mb-3">
+                <li>
+                  Peintures acryliques mates, satinées et laques d'aspect
+                  moderne
+                </li>
+                <li>
+                  Enduits d'étanchéité pour toitures dalles et terrasses
+                  exposées
+                </li>
+                <li>
+                  Rouleaux anti-goutte, pinceaux plats, bacs et rubans de
+                  masquage
+                </li>
+                <li>Plâtres fins et mortiers de réparation murale</li>
+              </ul>
+              <div class="mt-auto">
+                <span class="badge bg-primary"
+                  >Haute résistance aux intempéries</span
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- SERVICES COMPLÉMENTAIRES VÉRIFIÉS -->
+      <section class="bg-light p-4 p-md-5 rounded-3 mb-5">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Nos services logistiques d'accompagnement</h2>
+          <p class="text-muted">
+            Des prestations concrètes pour faciliter le déroulement de votre
+            chantier
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <div class="bg-white p-4 rounded-3 border h-100">
+              <div class="d-flex align-items-center mb-3">
+                <span class="fs-1 me-3 text-danger">🚚</span>
+                <h3 class="h4 mb-0 fw-bold text-primary">
+                  Service de livraison sur chantier
+                </h3>
+              </div>
+              <p class="text-muted mb-0">
+                Pour vos commandes importantes (palettes de ciment, tonnes de
+                fer, blocs ou commandes d'outillage pour entreprises), IBO
+                KINKAY assure la livraison sécurisée directement sur votre
+                chantier dans la zone métropolitaine (Port-au-Prince, Delmas,
+                Pétion-Ville, Tabarre, etc.).
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="bg-white p-4 rounded-3 border h-100">
+              <div class="d-flex align-items-center mb-3">
+                <span class="fs-1 me-3 text-danger">🔧</span>
+                <h3 class="h4 mb-0 fw-bold text-primary">
+                  Location d'équipements spécialisés
+                </h3>
+              </div>
+              <p class="text-muted mb-0">
+                Certaines phases de travaux ne justifient pas l'achat d'un
+                équipement lourd. IBO KINKAY propose la location de matériel
+                spécifique pour vous permettre d'avancer sereinement sans
+                immobiliser votre trésorerie.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION APPEL À L'ACTION -->
+      <div class="text-center py-3">
+        <h3 class="fw-bold mb-3">
+          Besoin d'une confirmation de stock ou d'un devis ?
+        </h3>
+        <p class="text-muted mb-4">
+          Nos vendeurs-conseils vous accueillent à Delmas 29 et Pétion-Ville.
+        </p>
+        <a href="contact.html" class="btn-ibo-primary"
+          >Voir toutes les coordonnées & horaires</a
+        >
+      </div>
+    </main>
+
+    <!-- PIED DE PAGE COMMUN -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="bg-white p-2 rounded d-inline-block mb-3">
+              <img
+                src="images/logo/logo-cropped.png"
+                alt="IBO KINKAY S.A."
+                style="height: 40px; width: auto"
+              />
+            </div>
+            <p class="text-light small">
+              Quincaillerie moderne et distribution de matériaux de construction
+              en Haïti. Magasins à Delmas 29 et Pétion-Ville au service des
+              bâtisseurs.
+            </p>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2">
+            <h5 class="fw-bold">Navigation</h5>
+            <ul class="footer-links">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="apropos.html">À propos</a></li>
+              <li><a href="services.html">Services & Produits</a></li>
+              <li><a href="realisations.html">Réalisations</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-3">
+            <h5 class="fw-bold">Succursales</h5>
+            <address class="small text-light">
+              <strong>Delmas (Siège) :</strong><br />
+              195, Angle Delmas 29 & Autoroute de Delmas<br /><br />
+              <strong>Pétion-Ville :</strong><br />
+              10, Angle Rue Gabart & Rue Aubran
+            </address>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <h5 class="fw-bold">Horaires & Contact</h5>
+            <p class="small text-light mb-1">
+              <strong>Téléphone :</strong> +509 3458-3385 / 3916-3385
+            </p>
+            <p class="small text-light mb-1">
+              <strong>Lundi - Vendredi :</strong> 08:00 – 17:00
+            </p>
+            <p class="small text-light mb-3">
+              <strong>Samedi :</strong> 08:00 – 14:00 (Delmas: 17:00)
+            </p>
+            <a href="contact.html" class="btn-ibo-primary btn-sm"
+              >Page Contact & Plan</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="mb-0">
+            &copy; 2026 IBO KINKAY S.A. — Tous droits réservés.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bouton retour en haut (JavaScript) -->
+    <button
+      type="button"
+      id="btn-retour-haut"
+      class="btn-retour-haut"
+      aria-label="Retour en haut"
+    >
+      &uarr;
+    </button>
+
+    <!-- Script JavaScript commun -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

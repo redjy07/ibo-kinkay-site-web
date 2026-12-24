@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coordonnées officielles, localisation et formulaire de contact d'IBO KINKAY S.A. à Delmas 29 et Pétion-Ville, Haïti.">
+  <title>Contactez-nous | IBO KINKAY S.A. - Matériaux & Quincaillerie</title>
+  <link rel="icon" type="image/png" href="images/logo/favicon.png">
+
+  <!-- Feuille de style Bootstrap 5 (CSS uniquement) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  
+  <!-- Feuille de style personnalisée -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE ET NAVIGATION COMMUNE -->
+  <header class="site-header">
+    <div class="container py-2">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <a href="index.html" class="d-flex align-items-center" aria-label="Accueil IBO KINKAY">
+          <img src="images/logo/logo-cropped.png" alt="Logo officiel IBO KINKAY S.A." class="brand-logo-img">
+        </a>
+
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a href="index.html" class="site-nav-link">Accueil</a>
+          <a href="apropos.html" class="site-nav-link">À propos</a>
+          <a href="services.html" class="site-nav-link">Services & Produits</a>
+          <a href="realisations.html" class="site-nav-link">Réalisations</a>
+          <a href="contact.html" class="site-nav-link active nav-cta">Contactez-nous</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- BANNIÈRE DE LA PAGE -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Contact & Localisation</h1>
+      <p>Retrouvez nos succursales de Delmas et Pétion-Ville ou écrivez-nous</p>
+    </div>
+  </div>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="container mb-5">
+
+    <div class="row g-5">
+
+      <!-- COLONNE GAUCHE : COORDONNÉES RÉELLES & PHOTO DU BÂTIMENT -->
+      <div class="col-12 col-lg-5">
+        <h2 class="fw-bold mb-4">Nos Succursales Officielles</h2>
+
+        <!-- Photo réelle du bâtiment IBO pour identification visuelle immédiate -->
+        <div class="mb-4">
+          <img src="images/accueil/batiment-ibo.png" alt="Bâtiment commercial IBO KINKAY avec enseigne 3D sur le toit" class="rounded-3 shadow-sm w-100">
+          <small class="text-muted d-block mt-1">Repère visuel : Bâtiment moderne avec enseigne 3D IBO KINKAY sur le toit</small>
+        </div>
+
+        <!-- Carte Delmas -->
+        <div class="contact-info-card">
+          <h3 class="h5 fw-bold text-primary mb-2">📍 Succursale Delmas (Siège & Grand Magasin)</h3>
+          <p class="text-muted small mb-2">
+            195, Angle de Delmas 29 & Autoroute de Delmas<br>
+            Port-au-Prince, Haïti
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <a href="tel:+50934583385" class="btn-phone btn-sm">📞 Appeler Delmas (+509 3458-3385)</a>
+          </div>
+        </div>
+
+        <!-- Carte Pétion-Ville -->
+        <div class="contact-info-card">
+          <h3 class="h5 fw-bold text-primary mb-2">📍 Succursale Pétion-Ville (IBO Kinkay PV)</h3>
+          <p class="text-muted small mb-2">
+            10, Angle Rue Gabart & Rue Aubran<br>
+            Pétion-Ville, Haïti
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <a href="tel:+50939163385" class="btn-phone btn-sm">📞 Appeler P-Ville (+509 3916-3385)</a>
+          </div>
+        </div>
+
+        <!-- Horaires & WhatsApp -->
+        <div class="contact-info-card bg-light">
+          <h3 class="h5 fw-bold text-dark mb-3">🕒 Horaires d'Ouverture</h3>
+          <ul class="list-unstyled small text-muted mb-3">
+            <li class="mb-1"><strong>Lundi au Vendredi :</strong> 08:00 – 17:00</li>
+            <li class="mb-1"><strong>Samedi :</strong> 08:00 – 14:00 (Delmas jusqu'à 17:00)</li>
+            <li><strong>Dimanche :</strong> Fermé</li>
+          </ul>
+
+          <h3 class="h6 fw-bold text-dark mb-2">Ligne WhatsApp Officielle</h3>
+          <p class="small text-muted mb-3">Pour vos listes de devis ou questions rapides :</p>
+          <a href="https://wa.me/50934583385" target="_blank" rel="noopener noreferrer" class="btn-whatsapp w-100 justify-content-center">
+            💬 Écrire sur WhatsApp (+509 3458-3385)
+          </a>
+        </div>
+      </div>
+
+      <!-- COLONNE DROITE : FORMULAIRE DE CONTACT HTML5 STATIQUE -->
+      <div class="col-12 col-lg-7">
+        <div class="contact-form-wrapper">
+          <h2 class="fw-bold mb-3">Formulaire de Renseignement</h2>
+          <p class="text-muted small mb-4">
+            Préparez votre demande ou estimation de matériaux auprès de nos conseillers.
+          </p>
+
+          <form id="formulaire-contact" action="#" method="get" novalidate>
+            <div class="row g-3">
+
+              <!-- Nom complet -->
+              <div class="col-12 col-md-6">
+                <label for="nom" class="form-label">Nom et Prénom <span class="text-danger">*</span></label>
+                <input type="text" id="nom" name="nom" class="form-control" placeholder="Ex: Jean-Baptiste Dupont" required>
+              </div>
+
+              <!-- Téléphone -->
+              <div class="col-12 col-md-6">
+                <label for="telephone" class="form-label">Numéro de Téléphone <span class="text-danger">*</span></label>
+                <input type="tel" id="telephone" name="telephone" class="form-control" placeholder="+509 XXXX-XXXX" required>
+              </div>
+
+              <!-- Adresse courriel -->
+              <div class="col-12 col-md-6">
+                <label for="email" class="form-label">Adresse Courriel</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="nom@exemple.com">
+              </div>
+
+              <!-- Succursale préférée -->
+              <div class="col-12 col-md-6">
+                <label for="succursale" class="form-label">Succursale de référence</label>
+                <select id="succursale" name="succursale" class="form-select">
+                  <option value="delmas">Succursale Delmas (Delmas 29)</option>
+                  <option value="petion-ville">Succursale Pétion-Ville (Gabart & Aubran)</option>
+                </select>
+              </div>
+
+              <!-- Catégorie concernée -->
+              <div class="col-12">
+                <label for="categorie" class="form-label">Catégorie de matériaux / Service</label>
+                <select id="categorie" name="categorie" class="form-select">
+                  <option value="outillage">Outillage professionnel (DeWALT, Stanley, Truper)</option>
+                  <option value="materiaux">Gros œuvre & Ciment IBO</option>
+                  <option value="equipements">Équipements, Batteries solaires, Échelles</option>
+                  <option value="plomberie">Plomberie PVC & Raccords</option>
+                  <option value="electricite">Électricité & Câblage</option>
+                  <option value="peinture">Peintures & Finitions</option>
+                  <option value="livraison">Demande de livraison sur chantier</option>
+                  <option value="autre">Autre demande</option>
+                </select>
+              </div>
+
+              <!-- Message -->
+              <div class="col-12">
+                <label for="message" class="form-label">Votre Demande ou Liste de Matériaux <span class="text-danger">*</span></label>
+                <textarea id="message" name="message" rows="5" class="form-control" placeholder="Précisez la nature de votre chantier, les quantités estimées ou toute question technique..." required></textarea>
+              </div>
+
+              <!-- Bouton de soumission -->
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn-ibo-primary w-100 py-2">
+                  Envoyer et prévisualiser la demande
+                </button>
+              </div>
+
+            </div>
+          </form>
+
+          <!-- Zone de confirmation / erreur affichée en JavaScript -->
+          <div id="message-confirmation" class="alert d-none mt-4" role="status"></div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- PIED DE PAGE COMMUN -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="bg-white p-2 rounded d-inline-block mb-3">
+            <img src="images/logo/logo-cropped.png" alt="IBO KINKAY S.A." style="height: 40px; width: auto;">
+          </div>
+          <p class="text-light small">
+            Quincaillerie moderne et distribution de matériaux de construction en Haïti. Magasins à Delmas 29 et Pétion-Ville au service des bâtisseurs.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5 class="fw-bold">Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="services.html">Services & Produits</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-3">
+          <h5 class="fw-bold">Succursales</h5>
+          <address class="small text-light">
+            <strong>Delmas (Siège) :</strong><br>
+            195, Angle Delmas 29 & Autoroute de Delmas<br><br>
+            <strong>Pétion-Ville :</strong><br>
+            10, Angle Rue Gabart & Rue Aubran
+          </address>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <h5 class="fw-bold">Horaires & Contact</h5>
+          <p class="small text-light mb-1"><strong>Téléphone :</strong> +509 3458-3385 / 3916-3385</p>
+          <p class="small text-light mb-1"><strong>Lundi - Vendredi :</strong> 08:00 – 17:00</p>
+          <p class="small text-light mb-3"><strong>Samedi :</strong> 08:00 – 14:00 (Delmas: 17:00)</p>
+          <a href="contact.html" class="btn-ibo-primary btn-sm">Page Contact & Plan</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">
+          &copy; 2026 IBO KINKAY S.A. — Tous droits réservés.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut (JavaScript) -->
+  <button type="button" id="btn-retour-haut" class="btn-retour-haut" aria-label="Retour en haut">&uarr;</button>
+
+  <!-- Script JavaScript commun -->
+  <script src="js/script.js"></script>
+</body>
+</html>
